@@ -1,0 +1,74 @@
+=== POLYMARKET CHECKS ===
+
+[Polymarket] Will Crystal Palace be relegated from the 2026-27 Premier League? (YES)
+  Best ask: $0.430 | Average: $0.722 | Slippage: +6789 bps
+  Spent: $12,040 | Payout: $16,678 | Gain if it happens: $4,638
+  Short by $487,960: needs OTC / block market-maker quote
+
+[Polymarket] Will Manchester City be relegated from the 2026-27 Premier League? (YES)
+  Best ask: $0.470 | Average: $0.947 | Slippage: +10141 bps
+  Spent: $132,751 | Payout: $140,238 | Gain if it happens: $7,487
+  Short by $367,249: needs OTC / block market-maker quote
+
+[Polymarket] Will Manchester City be relegated from the Premier League in 2026-27? (YES)
+  Best ask: $0.520 | Average: $0.573 | Slippage: +1019 bps
+  Spent: $10,432 | Payout: $18,207 | Gain if it happens: $7,775
+  Short by $489,568: needs OTC / block market-maker quote
+
+[Polymarket] Will Manchester City be relegated from the Premier League by June 30, 2028? (YES)
+  Best ask: $0.660 | Average: $0.733 | Slippage: +1102 bps
+  Spent: $5,253 | Payout: $7,168 | Gain if it happens: $1,916
+  Short by $494,747: needs OTC / block market-maker quote
+
+[Polymarket] Will the average Ornn B200 rental price in January 2027 be above $7.50? (NO)
+  Best ask: $0.170 | Average: $0.458 | Slippage: +16959 bps
+  Spent: $10,571 | Payout: $23,065 | Gain if it happens: $12,494
+  Short by $489,429: needs OTC / block market-maker quote
+
+[Polymarket] Will the average Ornn B200 rental price in March 2027 be above $7.50? (NO)
+  Best ask: $0.320 | Average: $0.834 | Slippage: +16067 bps
+  Spent: $53,553 | Payout: $64,201 | Gain if it happens: $10,649
+  Short by $446,447: needs OTC / block market-maker quote
+
+[Polymarket] Will the average Ornn B200 rental price in February 2027 be above $7.50? (NO)
+  Best ask: $0.260 | Average: $0.533 | Slippage: +10491 bps
+  Spent: $14,099 | Payout: $26,464 | Gain if it happens: $12,365
+  Short by $485,901: needs OTC / block market-maker quote
+
+=== KALSHI EPL RELEGATION ===
+
+[Kalshi] Will Crystal Palace be relegated from EPL in 2026-27 Season? — Crystal Palace [KXEPLRELEGATION-27-CRY] (YES)
+  Best ask: $0.450 | Average: $0.961 | Slippage: +11351 bps
+  Spent: $61,988 | Payout: $64,517 | Gain if it happens: $2,530
+  Short by $438,012: needs OTC / block market-maker quote
+
+[Kalshi] Will Manchester City be relegated from EPL in 2026-27 Season? — Manchester City [KXEPLRELEGATION-27-MCI] (YES)
+  Best ask: $0.480 | Average: $0.933 | Slippage: +9447 bps
+  Spent: $68,346 | Payout: $73,219 | Gain if it happens: $4,873
+  Short by $431,654: needs OTC / block market-maker quote
+
+=== KALSHI GPU COMPUTE SERIES ===
+
+[Kalshi] no open markets in series KXB200W
+
+[Kalshi] no open markets in series KXB200MON
+
+[Kalshi] no open markets in series KXB200Q
+
+[Kalshi] no open markets in series KXB200WS
+
+[Kalshi] no open markets in series KXB200MS
+
+[Kalshi] no open markets in series KXH100W
+
+[Kalshi] no open markets in series KXH100MON
+
+[Kalshi] no open markets in series KXH100Q
+
+[Kalshi] no open markets in series KXH100WS
+
+[Kalshi] no open markets in series KXH100MS
+[('KXB200MON', 'B200 Monthly Price'), ('KXRANKLISTSONGBBH100', 'WHICH SONGS WILL ENTER THE BILLBOARD HOT 100'), ('KXB200MAX', 'B100 Yearly Directional Price'), ('KXB200TEST', 'B200 Weekly'), ('KXCMECOMPUTE', 'Will the CME offer compute futures before 2027?'), ('KXH200W', 'H200 Weekly Price'), ('KXCHINAAGPURCHASE', 'Will China announce additional U.S. agricultural purchases in Sep 2026?'), ('KXFLOP', 'Flop compute'), ('KXSMCI10QK', 'Super Micro Computer 10-Q/10-K filing date'), ('KXB200WS', 'B200 Weekly'), ('KXH100MON', 'H100 Monthly Price'), ('KXH200CHINA', 'Nvidia H200 chips delivered to China before 2027?'), ('KXH200MAX', 'H200 Yearly Directional Price'), ('KXA100MAX', 'A100 Yearly Directional Price'), ('KXGPURULE', 'GPU export restrictions'), ('KXA100MON', 'A100 Monthly Price'), ('KXH100Q', 'H100 Quarterly Directional Price'), ('KXB200AVGTEST', 'B200 Monthly Average'), ('KXB200Q', 'B200 Quarterly Directional Price'), ('KXH200REVOKE', 'US suspends or revokes Nvidia H200 China export license?'), ('KXB200MS', 'B200 Monthly'), ('KXH100W', 'H100 Weekly Price'), ('KXH100MAX', 'H100 Yearly Directional Price'), ('KXH200Q', 'H200 Quarterly Directional Price'), ('KXH100MS', 'H100 Monthly'), ('KXGPUSDW', 'Will GBPUSD end the week above 1.3625?'), ('KXH200WS', 'Weekly H200'), ('KXH100WS', 'H100 Weekly'), ('KXA100W', 'A100 Weekly Price'), ('KXA100MS', 'A100 Monthly'), ('KXH200MS', 'H200 Monthly'), ('KXTESTB200', 'Weekly B200 Compute Price'), ('KXA100Q', 'A100 Quarterly Directional Price'), ('KXB200W', 'B200 Weekly Price'), ('KXH200MON', 'H200 Monthly Price'), ('KXA100WS', 'A100 Weekly')]
+KXB200W []
+KXB200MON []
+KXH100MON []
